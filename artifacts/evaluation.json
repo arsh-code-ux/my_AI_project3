@@ -1,0 +1,120 @@
+{
+  "dataset": {
+    "rows": 2400,
+    "source": "synthetic educational demo data",
+    "seed": 42
+  },
+  "split": {
+    "train": 1800,
+    "test": 600,
+    "strategy": "stratified 75/25 split"
+  },
+  "labels": [
+    "Low",
+    "Moderate",
+    "High",
+    "Urgent"
+  ],
+  "models": [
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.9383,
+      "precision_macro": 0.9004,
+      "recall_macro": 0.81,
+      "f1_macro": 0.8446,
+      "confusion_matrix": [
+        [
+          372,
+          6,
+          0,
+          0
+        ],
+        [
+          15,
+          112,
+          1,
+          0
+        ],
+        [
+          0,
+          9,
+          74,
+          1
+        ],
+        [
+          0,
+          0,
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.915,
+      "precision_macro": 0.9216,
+      "recall_macro": 0.7755,
+      "f1_macro": 0.8265,
+      "confusion_matrix": [
+        [
+          372,
+          6,
+          0,
+          0
+        ],
+        [
+          21,
+          105,
+          2,
+          0
+        ],
+        [
+          2,
+          15,
+          67,
+          0
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "model": "Support Vector Machine",
+      "accuracy": 0.8633,
+      "precision_macro": 0.813,
+      "recall_macro": 0.7015,
+      "f1_macro": 0.74,
+      "confusion_matrix": [
+        [
+          363,
+          15,
+          0,
+          0
+        ],
+        [
+          31,
+          86,
+          11,
+          0
+        ],
+        [
+          3,
+          15,
+          65,
+          1
+        ],
+        [
+          0,
+          1,
+          5,
+          4
+        ]
+      ]
+    }
+  ],
+  "selected_model": "Decision Tree"
+}
